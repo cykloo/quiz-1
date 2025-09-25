@@ -1,0 +1,53 @@
+header {
+  background: rgb(31, 100, 161);
+  color: white;
+  padding: 40px 20px;
+  position: relative; 
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+  text-align: center; 
+}
+
+h2 {
+  text-align: center; 
+}
+
+p {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.8;
+  color: #222;
+}
+
+ul {
+  margin-left: 30px;
+  font-size: 20px;
+  line-height: 1.8;
+  list-style-type: disc;
+  padding-left: 0px;
+}
+
+li {
+  margin-bottom: 0px;
+}
+
+nav {
+  position: absolute;
+  top: 20px;
+  right: 20px; 
+}
+
+nav a {
+  margin: 0 15px;
+  color: black;
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: rgb(249, 249, 249);
+}
